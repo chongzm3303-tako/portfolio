@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chong Zhi Ming | Game programmer and software developer</title>
-<meta name="description" content="Portfolio of Chong Zhi Ming, a game programmer and software developer working in Unity, C# and HLSL. Open to software development, game development and technical art roles.">
+<meta name="description" content="Portfolio of Chong Zhi Ming, a game programmer and software developer working in Unity, C# and HLSL. Open to IT relevant, software development, game development and technical art roles.">
 <meta property="og:title" content="Chong Zhi Ming | Game programmer and software developer">
 <meta property="og:description" content="Gameplay code, shaders and visual effects in Unity. Open to software development, game development and technical art roles.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#2f2fe0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffd23f'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%2317143d'%3ECZ%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&display=swap">
@@ -23,8 +24,9 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="#top">Chong Zhi Ming</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
     <nav class="site-nav" aria-label="Main">
-      <ul>
+      <ul id="site-menu">
         <li><a href="#about">About</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -101,7 +103,21 @@
 
         <article class="card">
           <div class="media">
-            <img src="assets/project-ttt.png" alt="Screenshot of the tic tac toe game" width="1280" height="720" loading="lazy" onerror="this.hidden=true">
+            <img src="assets/project-pdf.jpg" alt="Screenshot of the PDF editor showing the page list and a highlighted page" width="1280" height="720" loading="lazy" onerror="this.hidden=true">
+          </div>
+          <div class="card-body">
+            <h3>PDF editor</h3>
+            <p>A lightweight Windows desktop app for editing PDFs. Combine several files, then reorder or delete pages. Highlight text, add or replace text, and insert images or a signature. Every edit can be undone and redone.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Desktop app</li><li>Dear ImGui</li><li>GLFW</li><li>MuPDF</li>
+            </ul>
+            <a class="more" href="https://github.com/chongzm3303-tako/PDF-editor">View on GitHub<span class="sr"> for PDF editor</span></a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="media">
+            <img src="assets/project-ttt.jpg" alt="Screenshot of the tic tac toe game" width="1280" height="720" loading="lazy" onerror="this.hidden=true">
           </div>
           <div class="card-body">
             <h3>Tic tac toe, 3 marks only</h3>
@@ -153,19 +169,19 @@
       <dl class="skill-groups">
         <div>
           <dt>Programming languages</dt>
-          <dd><ul class="tags"><li>C#</li><li>C++</li><li>C</li><li>Java</li><li>Python</li><li>JavaScript</li><li>SQL</li><li>HLSL</li></ul></dd>
+          <dd><ul class="tags"><li>C#</li><li>C++</li><li>C</li><li>Java</li><li>Python</li><li>JavaScript</li><li>SQL</li><li>HLSL</li><li>Java Spring Boot</li></ul></dd>
         </div>
         <div>
           <dt>Game development</dt>
-          <dd><ul class="tags"><li>Unity</li><li>Blender</li><li>Gameplay programming</li><li>AI behaviors</li><li>Shader programming</li><li>VFX</li><li>Tools development</li><li>Level development</li><li>Performance optimization</li></ul></dd>
+          <dd><ul class="tags"><li>Unity</li><li>Blender</li><li>Gameplay programming</li><li>Shader programming</li><li>VFX</li><li>Tools development</li><li>Level development</li><li>Performance optimization</li></ul></dd>
         </div>
         <div>
           <dt>Ways of working</dt>
-          <dd><ul class="tags"><li>Team collaboration</li><li>Agile and Scrum</li><li>SOLID principles</li></ul></dd>
+          <dd><ul class="tags"><li>Team collaboration</li><li>Agile</li><li>Scrum</li><li>SOLID principles</li></ul></dd>
         </div>
         <div>
           <dt>Hardware and systems</dt>
-          <dd><ul class="tags"><li>Hardware diagnostics</li><li>Operating system and driver troubleshooting</li></ul></dd>
+          <dd><ul class="tags"><li>Hardware diagnostics</li><li>Operating system and driver troubleshooting</li><li>CCTV installation and maintenance</li></ul></dd>
         </div>
       </dl>
     </div>
@@ -200,7 +216,7 @@
           <dt><img class="icon" src="assets/icons/email.png" alt="" width="20" height="20" onerror="this.hidden=true">Email</dt>
           <dd><a class="mail" href="mailto:chongzm3303@gmail.com">chongzm3303@gmail.com</a></dd>
           <dt><img class="icon" src="assets/icons/linkedin.png" alt="" width="20" height="20" onerror="this.hidden=true">LinkedIn</dt>
-          <dd><a href="https://www.linkedin.com/in/chong-zhi-ming-91769a393">linkedin.com/in/chong-zhi-ming-91769a393</a></dd>
+          <dd><a href="https://www.linkedin.com/in/chong-zhi-ming">linkedin.com/in/chong-zhi-ming</a></dd>
           <dt><img class="icon" src="assets/icons/github.png" alt="" width="20" height="20" onerror="this.hidden=true"  >GitHub</dt>
           <dd><a href="https://github.com/chongzm3303-tako">github.com/chongzm3303-tako</a></dd>
           <dt><img class="icon" src="assets/icons/itch.png" alt="" width="20" height="20" onerror="this.hidden=true">itch.io</dt>

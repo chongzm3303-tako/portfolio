@@ -65,6 +65,7 @@ a { color: var(--accent); text-underline-offset: 0.2em; }
 .site-header { background: var(--hero); color: var(--on-hero); }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 2rem; padding-block: 0.9rem; }
 .brand { color: inherit; font-weight: 800; text-decoration: none; letter-spacing: -0.01em; }
+.menu-btn { display: none; min-height: 44px; padding: 0 1rem; background: transparent; color: var(--on-hero); border: 2px solid var(--on-hero-dim); border-radius: 8px; font: inherit; font-weight: 700; cursor: pointer; }
 .site-nav ul { display: flex; flex-wrap: wrap; gap: 0.1rem 1.4rem; }
 .site-nav a { position: relative; display: inline-block; padding-block: 0.5rem; color: var(--on-hero-dim); font-weight: 600; text-decoration: none; }
 .site-nav a[aria-current] { color: var(--on-hero); }
@@ -146,7 +147,11 @@ h3 { font-size: 1.3rem; line-height: 1.25; letter-spacing: -0.01em; font-weight:
   .contact-list { grid-template-columns: max-content 1fr; align-items: center; gap: 1rem 2rem; }
 }
 @media (max-width: 39.99rem) {
-  .brand { display: none; }
+  .js .menu-btn { display: inline-block; }
+  .site-nav { flex-basis: 100%; }
+  .js .site-header:not(.menu-open) .site-nav { display: none; }
+  .site-nav ul { flex-direction: column; gap: 0; padding-bottom: 0.5rem; }
+  .site-nav a { padding-block: 0.8rem; font-size: 1.125rem; }
 }
 @media (min-width: 52rem) {
   html { scroll-padding-top: 4.5rem; }

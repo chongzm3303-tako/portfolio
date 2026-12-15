@@ -1,4 +1,22 @@
 (function () {
+  var header = document.querySelector('.site-header');
+  var btn = header && header.querySelector('.menu-btn');
+  if (!btn) return;
+
+  function setOpen(open) {
+    header.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  }
+  function isOpen() { return btn.getAttribute('aria-expanded') === 'true'; }
+
+  btn.addEventListener('click', function () { setOpen(!isOpen()); });
+  header.addEventListener('click', function (e) { if (e.target.closest('.site-nav a')) setOpen(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) { setOpen(false); btn.focus(); }
+  });
+})();
+
+(function () {
   if (!('IntersectionObserver' in window)) return;
 
   var links = document.querySelectorAll('.site-nav a[href^="#"]');
